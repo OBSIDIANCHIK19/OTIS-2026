@@ -4,7 +4,6 @@
 /// @brief Проверка устойчивости линейной дискретной модели 1.8 по корням характеристического уравнения.
 
 #include <cmath>
-#include <complex>
 #include <iomanip>
 #include <ostream>
 
@@ -13,8 +12,7 @@
 /// @param a2 Коэффициент при y(t-1).
 /// @return true, если все корни лежат строго внутри единичной окружности.
 inline bool stable18(double a1, double a2) {
-    const double disc = a1 * a1 + 4.0 * a2;
-    if (disc >= 0.0) {
+    if (const double disc = a1 * a1 + 4.0 * a2; disc >= 0.0) {
         const double sqrtD = std::sqrt(disc);
         const double z1 = std::fabs((a1 + sqrtD) / 2.0);
         const double z2 = std::fabs((a1 - sqrtD) / 2.0);
@@ -29,8 +27,7 @@ inline void printStabilityCheck(double a1, double a2, std::ostream& out) {
     out << std::fixed << std::setprecision(4);
     out << "Характеристическое уравнение: z^2 - (" << a1 << ")*z - (" << a2 << ") = 0\n";
 
-    const double disc = a1 * a1 + 4.0 * a2;
-    if (disc >= 0.0) {
+    if (const double disc = a1 * a1 + 4.0 * a2; disc >= 0.0) {
         const double sqrtD = std::sqrt(disc);
         const double z1 = (a1 + sqrtD) / 2.0;
         const double z2 = (a1 - sqrtD) / 2.0;
