@@ -1,6 +1,5 @@
 /// @file main.cpp
 /// @brief Замкнутая система управления с ПИД-регулятором для объектов варианта 8:
-/// Model 1.8, Model 2.10, Model 3.2.
 
 #include <cmath>
 #include <cstdio>
