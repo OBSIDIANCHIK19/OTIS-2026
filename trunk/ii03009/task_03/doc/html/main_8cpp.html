@@ -113,7 +113,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('main_8cpp.html
 </div><!--header-->
 <div class="contents">
 
-<p>Замкнутая система управления с ПИД-регулятором для объектов варианта 8: <a class="el" href="class_model.html">Model</a> 1.8, <a class="el" href="class_model.html">Model</a> 2.10, <a class="el" href="class_model.html">Model</a> 3.2.  
+<p>Замкнутая система управления с ПИД-регулятором для объектов варианта 8:  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;cmath&gt;</code><br />
 <code>#include &lt;cstdio&gt;</code><br />
@@ -132,43 +132,11 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('main_8cpp.html
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a69cc17c257b137e911733e4da98484b5" id="r_a69cc17c257b137e911733e4da98484b5"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a69cc17c257b137e911733e4da98484b5">readDouble</a> (const std::string &amp;prompt)</td></tr>
-<tr class="memitem:aeeae3d1a3e8e024592bbb67458ad4dbb" id="r_aeeae3d1a3e8e024592bbb67458ad4dbb"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aeeae3d1a3e8e024592bbb67458ad4dbb">readInt</a> (const std::string &amp;prompt, int minValue, int maxValue)</td></tr>
-<tr class="memitem:a1c2fb9b73ea1430e73e719f555d6b727" id="r_a1c2fb9b73ea1430e73e719f555d6b727"><td class="memItemLeft">std::unique_ptr&lt; <a class="el" href="class_model.html">Model</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1c2fb9b73ea1430e73e719f555d6b727">makePlant</a> (int choice)</td></tr>
-<tr class="memitem:aa88a9afb84d7545196eb935deca3f5a4" id="r_aa88a9afb84d7545196eb935deca3f5a4"><td class="memItemLeft"><a class="el" href="class_pid_regulator.html">PidRegulator</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa88a9afb84d7545196eb935deca3f5a4">makeRegulator</a> ()</td></tr>
-<tr class="memitem:a6bbb2ab367d7bb5a77f1ab7b7ed3623f" id="r_a6bbb2ab367d7bb5a77f1ab7b7ed3623f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6bbb2ab367d7bb5a77f1ab7b7ed3623f">chooseMode</a> (int &amp;mode, int &amp;steps, double &amp;eps)</td></tr>
-<tr class="memitem:ac588b6ac8994850dd09f963208897903" id="r_ac588b6ac8994850dd09f963208897903"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac588b6ac8994850dd09f963208897903">runLoop</a> (<a class="el" href="class_model.html">Model</a> &amp;plant, <a class="el" href="class_pid_regulator.html">PidRegulator</a> &amp;pid, double w, int mode, int steps, double eps, std::ofstream &amp;csv)</td></tr>
 <tr class="memitem:ae66f6b31b5ad750f1fe042a706a4e3d4" id="r_ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a> ()</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Замкнутая система управления с ПИД-регулятором для объектов варианта 8: <a class="el" href="class_model.html">Model</a> 1.8, <a class="el" href="class_model.html">Model</a> 2.10, <a class="el" href="class_model.html">Model</a> 3.2. </p>
+<div class="textblock"><p>Замкнутая система управления с ПИД-регулятором для объектов варианта 8: </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
-<a id="a6bbb2ab367d7bb5a77f1ab7b7ed3623f" name="a6bbb2ab367d7bb5a77f1ab7b7ed3623f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6bbb2ab367d7bb5a77f1ab7b7ed3623f">&#9670;&#160;</a></span>chooseMode()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void chooseMode </td>
-          <td>(</td>
-          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>mode</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>steps</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">double &amp;</td>          <td class="paramname"><span class="paramname"><em>eps</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a id="ae66f6b31b5ad750f1fe042a706a4e3d4" name="ae66f6b31b5ad750f1fe042a706a4e3d4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae66f6b31b5ad750f1fe042a706a4e3d4">&#9670;&#160;</a></span>main()</h2>
 
@@ -180,129 +148,6 @@ Functions</h2></td></tr>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a1c2fb9b73ea1430e73e719f555d6b727" name="a1c2fb9b73ea1430e73e719f555d6b727"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1c2fb9b73ea1430e73e719f555d6b727">&#9670;&#160;</a></span>makePlant()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::unique_ptr&lt; <a class="el" href="class_model.html">Model</a> &gt; makePlant </td>
-          <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>choice</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aa88a9afb84d7545196eb935deca3f5a4" name="aa88a9afb84d7545196eb935deca3f5a4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa88a9afb84d7545196eb935deca3f5a4">&#9670;&#160;</a></span>makeRegulator()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="class_pid_regulator.html">PidRegulator</a> makeRegulator </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a69cc17c257b137e911733e4da98484b5" name="a69cc17c257b137e911733e4da98484b5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a69cc17c257b137e911733e4da98484b5">&#9670;&#160;</a></span>readDouble()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">double readDouble </td>
-          <td>(</td>
-          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>prompt</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aeeae3d1a3e8e024592bbb67458ad4dbb" name="aeeae3d1a3e8e024592bbb67458ad4dbb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aeeae3d1a3e8e024592bbb67458ad4dbb">&#9670;&#160;</a></span>readInt()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">int readInt </td>
-          <td>(</td>
-          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>prompt</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>minValue</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>maxValue</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ac588b6ac8994850dd09f963208897903" name="ac588b6ac8994850dd09f963208897903"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac588b6ac8994850dd09f963208897903">&#9670;&#160;</a></span>runLoop()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void runLoop </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="class_model.html">Model</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>plant</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="class_pid_regulator.html">PidRegulator</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>pid</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>w</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>mode</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>steps</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>eps</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">std::ofstream &amp;</td>          <td class="paramname"><span class="paramname"><em>csv</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
